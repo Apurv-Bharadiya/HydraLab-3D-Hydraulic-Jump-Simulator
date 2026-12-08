@@ -9,6 +9,8 @@
 [![Standards: USBR / ASCE](https://img.shields.io/badge/Standards-USBR_Monograph_25-amber.svg)](https://www.usbr.gov)
 [![License: MIT](https://img.shields.io/badge/License-MIT-emerald.svg)](LICENSE)
 [![60 FPS WebGL](https://img.shields.io/badge/Performance-60_FPS_Target-green)](https://github.com)
+[![DOI](https://zenodo.org/badge/github/1403256330.svg)](https://doi.org/10.5281/zenodo.24976221)
+
 
 > **Live Application**: [https://hydra-lab.vercel.app](https://hydra-lab.vercel.app/) & [https://hydralab.netlify.app/](https://hydralab.netlify.app/)   
 > **Repository**: [HydraLab-3D-Hydraulic-Jump-Simulator](https://github.com/Apurv-Bharadiya/HydraLab-3D-Hydraulic-Jump-Simulator)
