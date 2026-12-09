@@ -4,6 +4,7 @@ import { defineConfig } from 'vite'
 
 // https://vite.dev/config/
 export default defineConfig({
+  base: '/HydraLab-3D-Hydraulic-Jump-Simulator/',
   plugins: [
     react(),
     tailwindcss(),
