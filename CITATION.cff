@@ -1,19 +1,21 @@
 cff-version: 1.2.0
-message: "If you use HydraLab in your teaching, research, or engineering work, please cite it as below."
-title: "HydraLab: Interactive 3D Open-Channel and Hydraulic Jump Simulator"
-version: 1.0.0
-date-released: 2026-12-08
-url: "https://github.com/Apurv-Bharadiya/HydraLab-3D-Hydraulic-Jump-Simulator"
+title: "HydraLab 3D: Interactive Open-Channel Flow & Hydraulic Jump Simulator"
+message: "If you use HydraLab 3D in teaching, research, or hydraulic engineering analysis, please cite it using this metadata."
+type: software
 authors:
   - family-names: "Bharadiya"
     given-names: "Apurv"
     orcid: "https://orcid.org/0009-0009-1556-0899"
     affiliation: "L.D. College of Engineering, Ahmedabad"
-keywords:
-  - Hydraulics
-  - Hydraulic Jump
-  - Open-Channel Flow
-  - Three.js
-  - 3D Simulation
-  - Water Resources Engineering
+repository-code: "https://github.com/Apurv-Bharadiya/HydraLab-3D-Hydraulic-Jump-Simulator"
+url: "https://apurv-bharadiya.github.io/HydraLab-3D-Hydraulic-Jump-Simulator/"
 license: MIT
+version: "1.0.0"
+date-released: "2026-12-09"
+keywords:
+  - open-channel hydraulics
+  - hydraulic jump
+  - USBR stilling basins
+  - Three.js
+  - React Three Fiber
+  - water resources engineering
